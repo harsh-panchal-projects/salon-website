@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Lato, Libre_Baskerville } from "next/font/google";
+import { siteMetadata } from "@/config/seo";
 import "./globals.css";
 
 const body = Lato({
@@ -16,13 +17,7 @@ const display = Libre_Baskerville({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: "The Look Circle — Better days. Better business.",
-  description:
-    "A connected experience for beauty businesses and their customers. Explore The Look Circle, thoughtfully taking shape in India.",
-  robots: { index: false, follow: false },
-  icons: { icon: "/tlc/app-icon.png", apple: "/tlc/app-icon.png" },
-};
+export const metadata: Metadata = siteMetadata;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

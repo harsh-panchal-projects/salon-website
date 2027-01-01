@@ -291,8 +291,9 @@ export default function Home() {
               <em>that make us feel like ourselves.</em>
             </h2>
             <p>
-              From the everyday trim to a detail that’s entirely your own. We’re
-              building for the people and businesses behind beauty and grooming.
+              From salons and barber shops to beauty parlours, nail studios and
+              tattoo studios, we’re building for the people behind beauty and
+              grooming.
             </p>
           </div>
           <div className={styles.categoryMosaic}>
