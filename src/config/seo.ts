@@ -9,9 +9,9 @@ export const seo = {
   index: true,
   follow: true,
   shareImage: {
-    url: "/tlc/share-preview-v2.jpg",
+    url: "/tlc/share-preview-v3.jpg",
     width: 1200,
-    height: 628,
+    height: 630,
     type: "image/jpeg",
     alt: "The Look Circle salon management platform preview",
   },
@@ -29,7 +29,12 @@ export const siteMetadata: Metadata = {
     url: "/",
     siteName: "The Look Circle",
     type: "website",
-    images: [seo.shareImage],
+    images: [
+      {
+        ...seo.shareImage,
+        secureUrl: new URL(seo.shareImage.url, seo.siteUrl).toString(),
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
