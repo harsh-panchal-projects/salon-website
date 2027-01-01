@@ -9,9 +9,10 @@ export const seo = {
   index: true,
   follow: true,
   shareImage: {
-    url: "/tlc/share-preview.png",
-    width: 1734,
-    height: 907,
+    url: "/tlc/share-preview-v2.jpg",
+    width: 1200,
+    height: 628,
+    type: "image/jpeg",
     alt: "The Look Circle salon management platform preview",
   },
 } as const;
